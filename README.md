@@ -4,7 +4,7 @@
 <img src="https://img.shields.io/github/followers/AyushPatil8222?label=Followers&style=for-the-badge&color=0e75b6" alt="GitHub Followers" />
 
 <h2>Hey! I'm Ayush 👋</h2>
-<h3>AI Engineer | Machine Learning | LLM Applications</h3>
+<h3>AI Engineer | Agentic AI | Generative AI</h3>
 
 </div>
 
