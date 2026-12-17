@@ -1,17 +1,18 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=200&section=header&text=Ayush&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer&descSize=22&descAlignY=60" alt="Header banner" width="100%" />
+
 <img src="https://komarev.com/ghpvc/?username=AyushPatil8222&label=Profile%20Views&color=8b008b&style=for-the-badge" alt="Profile Views" />
 <img src="https://img.shields.io/github/followers/AyushPatil8222?label=Followers&style=for-the-badge&color=0e75b6" alt="GitHub Followers" />
 
-<h2>Hey! I'm Ayush 👋</h2>
-<h3>AI Engineer | Agentic AI | Generative AI</h3>
+<h3>Generative AI | Agentic AI | AI Engineer</h3>
 
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AyushPatil8222/AyushPatil8222/output/github-snake.svg" alt="GitHub Snake Animation" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AyushPatil8222&theme=react-dark&hide_border=true&bg_color=0d1117&color=58a6ff&line=bc8cff&point=ffffff&area=true&area_color=58a6ff" alt="Contribution Activity Graph" width="100%" />
 </div>
 
 <div align="center">
@@ -95,6 +96,7 @@ Hey there! I'm **Ayush**, an **AI Engineer**.
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=AyushPatil8222&show_icons=true&theme=radical&hide_border=false&count_private=true" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushPatil8222&layout=compact&theme=radical&hide_border=false" alt="Top Languages" />
 
 <br/>
 
