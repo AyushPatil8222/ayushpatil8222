@@ -3,9 +3,8 @@
 <img src="https://komarev.com/ghpvc/?username=AyushPatil8222&label=Profile%20Views&color=8b008b&style=for-the-badge" alt="Profile Views" />
 <img src="https://img.shields.io/github/followers/AyushPatil8222?label=Followers&style=for-the-badge&color=0e75b6" alt="GitHub Followers" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=435&lines=Hey!+I'm+Ayush;Cyber+Security+Learner;Blockchain+%26+Automation+Dev" alt="Typing SVG" />
-</a>
+<h2>Hey! I'm Ayush 👋</h2>
+<h3>AI Engineer | Machine Learning | LLM Applications</h3>
 
 </div>
 
@@ -23,17 +22,17 @@
 
 ## 👨‍💻 About Me
 
-Hey there! I'm **Ayush**
+Hey there! I'm **Ayush**, an **AI Engineer**.
 
-- 🔭 Exploring **Cyber Security**, **Cloud Security**, **Decentralized Storage** and **Blockchain**.
-- ⚙️ Automating everyday tasks with **Python**, **Playwright** and **Web3**.
-- 🧱 Building **Web3 Bots**, **Secure Storage Systems** and **AI-powered Automations**.
-- 🎯 Focused on **Red Teaming** and **Smart Contract Auditing**.
-- 🌐 Passionate about **Decentralized Technologies** and **Privacy Solutions**.
+- 🧠 Building **machine learning** and **deep learning** models that solve real problems.
+- 🤖 Developing **LLM-powered applications**, **RAG pipelines** and **AI agents**.
+- ⚙️ Automating workflows with **Python** and **AI-powered tools**.
+- 🚀 Taking models from notebooks to production with **APIs**, **Docker** and **cloud**.
+- 🔭 Currently exploring **Generative AI**, **MLOps** and **AI safety**.
 
 <div align="center">
 
-🛡️ **Cybersecurity Student** &nbsp;|&nbsp; 🧠 **Slow Learner, Fast Builder** &nbsp;|&nbsp; 🚀 **Blockchain Dev** &nbsp;|&nbsp; 🤖 **Automation Wizard**
+🧠 **AI Engineer** &nbsp;|&nbsp; 🤖 **LLM Builder** &nbsp;|&nbsp; ⚙️ **Automation Fan** &nbsp;|&nbsp; 🚀 **Fast Learner**
 
 </div>
 
@@ -41,44 +40,53 @@ Hey there! I'm **Ayush**
 
 ## 💻 Tech Stack
 
-**Languages & Development:**
+**Languages:**
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
-![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=flat-square&logo=solidity&logoColor=white)
 
-*(Programming languages and core development tools)*
+*(Core programming languages)*
 
-**Cloud & Infrastructure:**
+**Machine Learning & Deep Learning:**
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=Cloudflare&logoColor=white)
-![IPFS](https://img.shields.io/badge/IPFS-%23000000.svg?style=flat-square&logo=ipfs&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat-square&logo=Keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat-square&logo=opencv&logoColor=white&labelColor=101010)
 
-*(Cloud platforms, networking, and decentralized storage)*
+*(Model building, training and computer vision)*
 
-**DevOps & Automation:**
+**Generative AI & LLMs:**
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
+
+*(LLM apps, RAG, agents and prompt engineering)*
+
+**Data & Analysis:**
+
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626.svg?style=flat-square&logo=Jupyter&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black)
+
+*(Data handling, notebooks and visualization)*
+
+**Deployment & MLOps:**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
 
-*(Version control, CI/CD and automation tools)*
-
-**Specialized Technologies:**
-
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white)
-![Smart Contracts](https://img.shields.io/badge/Smart_Contracts-FF6600?style=flat-square&logo=ethereum&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=Selenium&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=flat-square&logo=Playwright&logoColor=white)
-
-*(Databases, blockchain and testing frameworks)*
+*(APIs, containers, cloud and CI/CD)*
 
 ---
 
@@ -101,7 +109,7 @@ Hey there! I'm **Ayush**
 - **Email:**
   [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ayushp822@gmail.com)
 
-🎯 Want to contribute? Feel free to open an issue or pull request!
+🎯 Want to collaborate on an AI project? Feel free to open an issue or pull request!
 
 <div align="right">
 
